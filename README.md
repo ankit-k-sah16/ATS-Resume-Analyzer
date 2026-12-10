@@ -32,9 +32,13 @@ The system leverages **Google Generative AI (Gemini API)** for advanced resume a
 * Increase chances of passing recruiter screening processes
 
 ## This project demonstrates practical experience in
+
         - Generative AI
         - API Integration
         - Prompt Engineering
         - NLP
         - AI Application Development
 through the creation of a real-world career assistance tool.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f76580e3-f360-4154-952e-7c0ab3dba40d" />
+
